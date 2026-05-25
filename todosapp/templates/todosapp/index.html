@@ -1,0 +1,184 @@
+{% load static %}<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Manual de Estudos - Aprenda com Vídeos</title>
+    <link rel="stylesheet" href="{% static 'todosapp/style.css' %}">
+
+</head>
+<body>
+    <!-- Cabeçalho com menu horizontal -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>📚 Meu Manual de Estudos</h1>
+            </div>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#" class="active">Início</a></li>
+                    <li><a href="#">Vídeos</a></li>
+                    <li><a href="#">Anotações</a></li>
+                    <li><a href="#">Exercícios</a></li>
+                    <li><a href="{% url 'home' %}">Home</a></li> #Ir para a pagina home.html
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+        <div class="container">
+            <!-- Seção do vídeo 1 -->
+            <section class="video-section">
+                <h2 class="video-title">🎥 Como instalar o Docker no Windows</h2>
+                
+                <!-- Container do vídeo centralizado -->
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/qrvx6ivyrQw" 
+                            title="YouTube video player - Instalação do Docker no Windows" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Descrição abaixo do vídeo -->
+                <div class="video-description">
+                    <h3>📖 Descrição do Vídeo</h3>
+                    <p>Instalação limpa e atualizada do Docker Desktop no Windows 11 (2026) em menos de 10 minutos.</p>
+                    <p><strong>🎯 Dica de estudo:</strong> Assista ao vídeo, faça anotações importantes e pratique o que aprendeu. Revise sempre que necessário!</p>
+                    <div class="video-meta">
+                        <span class="badge">📅 Adicionado em: Maio 2026</span>
+                        <span class="badge">⏱️ Duração: Vídeo completo</span>
+                        <span class="badge">🏷️ Categoria: Docker</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção do vídeo 2 -->
+            <section class="video-section">
+                <h2 class="video-title">🐳 
+Criando um container em Docker com o Python | Dockerfile | Docker build | Docker run</h2>
+                
+                <!-- Container do vídeo centralizado -->
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/8HeGvqQxpZU" 
+                            title="YouTube video player - Conceitos Fundamentais do Docker" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Descrição abaixo do vídeo -->
+                <div class="video-description">
+                    <h3>📖 Descrição do Vídeo</h3>
+                    <p>Nesse artigo a gente via criar uma imagem em Docker para rodar um simples script em Python, por fim, vamos gerar um container na qual o resultado do script será lançado do terminal.
+
+Por ser um exemplo bem simples, vamos ver vários conceitos interessantes e como criar um simples Dockerfile, contendo instruções minimas para rodar scripts em Python.</p>
+                    <p><strong>🎯 Dica de estudo:</strong> Após assistir, pratique os comandos mostrados no vídeo. Crie seu primeiro container e experimente os comandos básicos do Docker.</p>
+                    <div class="video-meta">
+                        <span class="badge">📅 Adicionado em: Maio 2026</span>
+                        <span class="badge">⏱️ Duração: Vídeo completo</span>
+                        <span class="badge">🏷️ Categoria: Docker</span>
+                        <span class="badge">🎓 Nível: Iniciante</span>
+                    </div>
+                </div>
+            </section>
+            <!-- Seção do vídeo 3 -->
+            <section class="video-section">
+                <h2 class="video-title">🎥 O Mapa do Django! Entendendo o desenvolvimento WEB com Python</h2>
+                
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/-nTJz0dA7As" 
+                            title="O Mapa do Django! Entendendo o desenvolvimento WEB com Python" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                
+                <div class="video-description">
+                    <h3>📖 Descrição do Vídeo</h3>
+                    <p>Nesse vídeo vamos conhecer um mapa didático sobre o Django, o framework mais famoso para desenvolvimento WEB com Python.</p>
+                    <div class="video-meta">
+                        <span class="badge">📅 Adicionado em: Data</span>
+                        <span class="badge">🏷️ Categoria: Sua categoria</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção do vídeo 4 -->
+            <section class="video-section">
+                <h2 class="video-title">🎥 Docker com Django, PostgreSQL e Compose para seu ambiente de desenvolvimento Python
+</h2>
+                
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/UNiRHn2iusg"                             
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                
+                <div class="video-description">
+                    <h3>📖 Descrição do Vídeo</h3>
+                    <p>Nesse vídeo você vai aprender a configurar o Docker com Django e PostgreSQL para seu ambiente de desenvolvimento Python.</p>
+                    <div class="video-meta">
+                        <span class="badge">📅 Adicionado em Maio 2026</span>
+                        <span class="badge">🏷️ Categoria: Sua categoria</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção para futuros vídeos (placeholder) -->
+            <section class="future-videos">
+                <h2>📺 Próximos Vídeos</h2>
+                <div class="videos-grid">
+                    <div class="video-card placeholder">
+                        <div class="card-icon">🐳</div>
+                        <h3>Docker Compose</h3>
+                        <p>Aprenda a gerenciar múltiplos containers com Docker Compose</p>
+                    </div>
+                    <div class="video-card placeholder">
+                        <div class="card-icon">🚢</div>
+                        <h3>Docker na Prática</h3>
+                        <p>Projetos reais usando Docker para desenvolvimento</p>
+                    </div>
+                    <div class="video-card placeholder">
+                        <div class="card-icon">📦</div>
+                        <h3>Containerização de Apps</h3>
+                        <p>Como containerizar suas aplicações do zero</p>
+                    </div>
+                </div>
+            </section>
+
+
+            
+        </div>
+        
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Meu Manual de Estudos - Todos os direitos reservados</p>
+            <p>🎯 Estude com consistência e você alcançará seus objetivos!</p>
+        </div>
+    </footer>
+</body>
+</html>
